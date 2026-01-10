@@ -1,5 +1,26 @@
 # Jobs
 # VP of Global Communications
+- company: (주)워트인텔리전스
+  position: 오리온 스쿼드 • FE챕터
+  duration: 2025.06 - 현재 (재직중)
+  summary:
+    - <b>AI 기반 특허 분석 서비스</b>의 프론트엔드 개발을 담당하고 있습니다.
+    - 스쿼드 단위 애자일 조직에서 FE챕터 멤버로 협업하고 있습니다.
+  projects:
+    - title: Keywert Insight
+      duration: 2025.06 - 현재 (진행중)
+      preview: “자연어로 특허를 탐색하고 인사이트를 정리해주는 AI 서비스”
+      items:
+        - main: AI 채팅 UI 전체 아키텍처 구현
+          subitems:
+            - SSE 실시간 스트리밍
+            - BlockKit 메세지 포맷 정의
+      skills:
+        - next.js(v15)
+        - typescript
+        - react-query
+        - tailwind
+
 - company: (주)블록오디세이
   position: 금융프로덕트 • 개발팀
   duration: 2021.02 - 2024.10 (3년 9개월)
@@ -8,20 +29,20 @@
     - 10명 규모의 팀에서 <b>블록체인 지갑 연동과 결제 로직</b>을 구현을 주로 담당한 프론트엔드 개발업무로 근무하였습니다.
     - <b>월간 프론트엔드 포럼</b>을 주도해서 진행해 Typescript, React Query, Next.js(App Router) 등을 도입해 문화 향상시켰습니다.
   projects:
-    - title: Pro.log
-      duration: 2024.07. - 2024.08. (1개월)
-      preview: “게임 확률 로그 웹사이트”
-      items:
-        - main: <b>Chart.js</b>로 데이터 시각화, 디자인팀과 협업해 기획-개발 동시 진행.
-        - main: 디자인팀과 협업해 기획-개발 동시 진행.
-      skills:
-        - next.js(v14)
-        - typescript
-        - react-query
-        - recoil
-        - tailwind
-        - chart.js
-        - jira
+    # - title: Pro.log
+    #   duration: 2024.07. - 2024.08. (1개월)
+    #   preview: “게임 확률 로그 웹사이트”
+    #   items:
+    #     - main: <b>Chart.js</b>로 데이터 시각화, 디자인팀과 협업해 기획-개발 동시 진행.
+    #     - main: 디자인팀과 협업해 기획-개발 동시 진행.
+    #   skills:
+    #     - next.js(v14)
+    #     - typescript
+    #     - react-query
+    #     - recoil
+    #     - tailwind
+    #     - chart.js
+    #     - jira
     - title: Odyssey AssetSquare
       duration: 2024.02. - 2024.07. (6개월)
       preview: “STO 플랫폼(어드민, 비즈, 유저) 개발”
@@ -79,15 +100,15 @@
         - scss module
         - tosspayments
         - i18n
-    - title: 이벤트 NFT 발행 페이지
-      duration: 2022.06. - 2022.07. (2개월)
-      # preview: “이벤트 NFT 발행 웹사이트”
-      items:
-        - main: <b>지갑 연결 및 발행 페이지</b> 구현
-        - main: 다양한 이벤트 테스트 및 운영 (<a href="https://daily.hankooki.com/news/articleView.html?idxno=844759" target="_blank" rel="noopener noreferrer">신한40주년이벤트</a>, 번개장터X신한카드, 신한 데모데이 퓨처스랩 2023 아트맵 NFT 이벤트 진행)
-      skills:
-        - react
-        - typescript
+    # - title: 이벤트 NFT 발행 페이지
+    #   duration: 2022.06. - 2022.07. (2개월)
+    #   # preview: “이벤트 NFT 발행 웹사이트”
+    #   items:
+    #     - main: <b>지갑 연결 및 발행 페이지</b> 구현
+    #     - main: 다양한 이벤트 테스트 및 운영 (<a href="https://daily.hankooki.com/news/articleView.html?idxno=844759" target="_blank" rel="noopener noreferrer">신한40주년이벤트</a>, 번개장터X신한카드, 신한 데모데이 퓨처스랩 2023 아트맵 NFT 이벤트 진행)
+    #   skills:
+    #     - react
+    #     - typescript
     - title: Revitu
       duration: 2022.01. - 2022.05. (5개월)
       preview: “NFT 자산 관리 <a href="https://revitu.blockodyssey.io" target="_blank" rel="noopener noreferrer">웹사이트</a>”

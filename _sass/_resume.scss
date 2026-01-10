@@ -142,6 +142,16 @@
     display: flex;
     flex-direction: column;
     gap: 40px;
+    margin-bottom: 2rem;
+    padding-bottom: 2rem;
+    // border-bottom: 1px solid $color-border;
+
+    &:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
     @include media_larger_than_mobile {
       display: flex;
       flex-direction: row;
