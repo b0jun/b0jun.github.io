@@ -2,35 +2,14 @@
 // ---------------------------------------/
 
 @mixin border-radius($radius) {
-  -webkit-border-radius: $radius;
-  -moz-border-radius: $radius;
   border-radius: $radius;
 }
 
 @mixin transition($value) {
-  -webkit-transition: $value;
-  -moz-transition: $value;
   transition: $value;
 }
 
-// Clearfix
-//
-// Clears floats via mixin (avoid using as a class).
-
-@mixin clearfix {
-  &:before {
-    display: table;
-    content: '';
-  }
-
-  &:after {
-    display: table;
-    clear: both;
-    content: '';
-  }
-}
-
-// media querie tools
+// Media query tools
 
 @mixin media_max($screen_width) {
   @media (max-width: $screen_width) {
@@ -45,13 +24,25 @@
 }
 
 @mixin media_larger_than_mobile {
-  @media (min-width: 600px) {
+  @media (min-width: $breakpoint-mobile) {
     @content;
   }
 }
 
 @mixin media_mobile {
-  @media (max-width: 600px) {
+  @media (max-width: $breakpoint-mobile) {
+    @content;
+  }
+}
+
+@mixin media_tablet {
+  @media (min-width: $breakpoint-mobile) and (max-width: $breakpoint-tablet) {
+    @content;
+  }
+}
+
+@mixin media_desktop {
+  @media (min-width: $breakpoint-tablet) {
     @content;
   }
 }
@@ -98,16 +89,16 @@
   font-weight: 700;
 }
 
-// layout
+// Layout
 
 @mixin section_border {
-  border-top: 4px solid #c7c7c7;
-  border-bottom: 2px solid #c7c7c7;
+  border-top: 4px solid $color-border;
+  border-bottom: 2px solid $color-border;
   padding: 0.2rem 0 0.4rem;
 }
 
 @mixin section_border_thin {
-  border-top: 1px solid #c7c7c7;
-  border-bottom: 1px solid #c7c7c7;
+  border-top: 1px solid $color-border;
+  border-bottom: 1px solid $color-border;
   padding: 0.2rem 0 0.2rem;
 }

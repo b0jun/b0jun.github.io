@@ -1,21 +1,33 @@
 // Variables
 // ---------------------------------------/
 
-$container-width: 980px !default;
-$grid-gutter:     10px !default;
+// Layout
+$container-width: 800px !default;
+$grid-gutter: 10px !default;
 
-// Colors
-$white:             #fff;
-$black:             #333;
+// Breakpoints
+$breakpoint-mobile: 600px;
+$breakpoint-tablet: 1024px;
 
-// Styles
-$text_color:        $black;
+// Colors - Base
+$white: #fff;
+$black: #333;
+$text-color: $black;
+$text-muted: #666;
+
+// Colors - Theme
+$color-primary: #3730a3;
+$color-primary-light: #e0e7ff;
+$color-accent: #0d92f4;
+$color-border: #c7c7c7;
+$color-background: #dbe2ef;
+$color-highlight: #b7e0ff;
 
 // Font stack
 $body-font: Helvetica, arial, nimbussansl, liberationsans, freesans, clean, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol" !default;
 
 // The base body size
-$body-font-size: 13px !default;
+$body-font-size: 16px !default;
 
 // Monospace font stack
 $mono-font: Consolas, "Liberation Mono", Menlo, Courier, monospace !default;

@@ -53,7 +53,6 @@
     margin-top: 2rem;
     margin-bottom: 1rem;
     padding: 0.4rem 0;
-    @include clearfix;
 
     .header-title {
       @include sans;
@@ -65,7 +64,7 @@
       margin: 0 0 0.5rem;
 
       @include media_larger_than_mobile {
-        float: left;
+        text-align: left;
         margin: 0;
       }
     }
@@ -79,40 +78,6 @@
   }
 }
 
-// .icon-links {
-//   margin: 0;
-//   padding: 0;
-//   list-style: none;
-//   position: relative;
-//   top: 4px;
-//   text-align: center;
-//   border-top: 2px solid #c7c7c7;
-//   padding-top: .4rem;
-
-//   @include media_larger_than_mobile {
-//     float: right;
-//     border-top: none;
-//     padding-top: 0;
-//   }
-
-//   .icon-link-item {
-//     display: inline-block;
-//     margin-left: 5px;
-//   }
-
-//   .icon-link { display: inline-block;
-
-//     &:hover .icon path {
-//       fill: #333;
-//       @include transition(all .2s ease);
-//     }
-//   }
-
-//   .icon {
-//     height: 28px;
-//   }
-// }
-
 .icon-links {
   margin: 0;
   padding: 0;
@@ -122,12 +87,6 @@
   gap: 4px;
   margin-top: 0.4rem;
 
-  // @include media_larger_than_mobile {
-  //   float: right;
-  //   border-top: none;
-  //   padding-top: 0;
-  // }
-
   .icon-link-item {
     display: flex;
     align-items: center;
@@ -135,13 +94,12 @@
 
   .icon-link {
     display: flex;
-    // padding: 4px 6px;
     margin: 4px 6px;
     align-items: center;
     gap: 4px;
 
     &:hover .icon path {
-      fill: #333;
+      fill: $black;
       @include transition(all 0.2s ease);
     }
   }
@@ -161,13 +119,13 @@
   width: 220px;
   font-size: 1.375rem;
   @include sans_light;
-  color: #333;
+  color: $black;
   line-height: 55px;
   @include transition(all 0.2s ease);
 
   &:hover {
-    background-color: #333;
-    color: #fff;
+    background-color: $black;
+    color: $white;
   }
 
   &.not-looking {
@@ -216,7 +174,7 @@
     margin: 0 0 0.5rem;
     line-height: 1;
     font-weight: 400;
-    color: grey;
+    color: $text-muted;
   }
   .experience-item-project-preview {
     font-size: 1rem;
@@ -233,8 +191,8 @@
     gap: 4px;
     li {
       list-style: none;
-      background-color: #e0e7ff;
-      color: #3730a3;
+      background-color: $color-primary-light;
+      color: $color-primary;
       font-size: 0.75rem;
       font-weight: 500;
       padding: 2px 6px;
@@ -261,7 +219,7 @@
     letter-spacing: -0.05rem;
     line-height: 1.2;
     display: inline;
-    box-shadow: inset 0 -10px 0 #b7e0ff;
+    box-shadow: inset 0 -10px 0 $color-highlight;
   }
 
   .resume-item-details {
@@ -269,7 +227,7 @@
     margin: 0 0 0.5rem;
     line-height: 1;
     font-weight: 400;
-    color: grey;
+    color: $text-muted;
     &.award-title {
       font-size: 1rem;
     }
@@ -281,7 +239,7 @@
     gap: 4px;
     li {
       padding: 12px;
-      background-color: #dbe2ef;
+      background-color: $color-background;
       list-style: none;
       border-radius: 10px;
       font-size: 14px;
@@ -300,12 +258,12 @@
   .resume-item-copy,
   .resume-item-list {
     a {
-      color: #333;
+      color: $black;
       text-decoration: none;
       border-bottom: 1px solid;
 
       &:hover {
-        color: #0d92f4;
+        color: $color-accent;
       }
     }
   }
@@ -315,10 +273,10 @@
   }
 }
 
-// footer styles
+// Footer styles
 
 .page-footer {
-  border-top: 4px solid #c7c7c7;
+  border-top: 4px solid $color-border;
   padding-top: 1.5rem;
   text-align: center;
   margin-bottom: 3rem;
@@ -326,11 +284,11 @@
   .footer-line {
     margin: 0;
     font-size: 0.875rem;
-    color: #999;
+    color: $text-muted;
 
     > a {
       font-weight: 700;
-      color: #333;
+      color: $black;
     }
   }
 }
