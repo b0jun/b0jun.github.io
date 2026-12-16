@@ -5,20 +5,13 @@
 
   <title>{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}</title>
 
-  <!-- Google font typography settings - defined in _config.yml -->
-  {% if site.resume_theme == 'default' %}
-  <link
-    href="https://fonts.googleapis.com/css?family=Lora:400,700|Open+Sans:400,300,800,700"
-    rel="stylesheet"
-    type="text/css"
-  />
+  <!-- Pretendard: _mixins.scss의 serif 폰트 스택에서 사용 -->
   <link
     rel="stylesheet"
     as="style"
     crossorigin
     href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"
   />
-  {% endif %}
 
   <meta
     name="description"

@@ -8,6 +8,15 @@ sass:
   sass_dir: _sass
   style: compressed
 
+# Jekyll 3.x는 exclude를 지정하면 기본 목록을 대체하므로 Gemfile·vendor도 함께 명시
+exclude:
+  - CLAUDE.md
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+
 # Resume settings
 resume_avatar: 'false'
 resume_name: '김병준'
@@ -15,7 +24,7 @@ resume_title: '프론트엔드 엔지니어'
 
 # used for the contact button in _layouts/resume.html
 resume_contact_email: 'bjkim6415@gmail.com'
-resume_header_intro: '<p>복잡한 도메인을 구조적으로 이해하고, 빠르게 변화하는 기술 환경 속에서 새로운 도구를 실질적인 제품 가치로 연결하는 <b>5년차 프론트엔드 개발자</b>입니다.<br/>현재는 <b>AI 기반 특허 분석 서비스</b>를 개발하며 고도화된 데이터를 직관적인 사용자 경험으로 정제하고, AI가 생성한 정보를 신뢰할 수 있는 인터페이스로 설계하는 데 집중하고 있습니다.<br/>또한 기술을 단순히 도입하는 데 그치지 않고, <b>문제 정의부터 구조화·문서화·공유까지</b> 이어지는 흐름을 구축하여 팀 전체의 기술 역량을 지속적으로 향상시키고 있습니다.</p>'
+resume_header_intro: '<p>AI 에이전트 서비스의 <b>스트리밍 UI</b>와 사내 <b>디자인 시스템</b>을 맡고 있는 <b>5년차 프론트엔드 개발자</b>입니다.<br/>반복되는 문제는 구조로 추상화하고, 여러 팀이 함께 쓰는 코드는 변경 정책과 마이그레이션 가이드로 깨뜨리지 않고 바꿔 왔습니다.<br/>결정의 근거는 ADR과 문서로 남겨, 팀원과 AI 코딩 에이전트가 같은 기준으로 일하도록 만듭니다.</p>'
 
 # use "yes" to display the email contact button,
 # "no" to display an "I'm not looking for work" message,
@@ -30,15 +39,12 @@ resume_section_education: true
 resume_section_projects: true
 resume_section_skills: true
 resume_section_recognition: true
-resume_section_links: true
-resume_section_associations: true
-# resume_section_interests:       true
 
 # Resume social links
 # uncomment the options you wish to display, and add your own URL
 resume_social_links:
   resume_github_url: 'https://github.com/b0jun'
-  resume_website_url: 'https://spicycookie.me'
+  resume_website_url: 'https://spicycookie.netlify.app'
 resume_print_social_links: true
 
 # Design settings
