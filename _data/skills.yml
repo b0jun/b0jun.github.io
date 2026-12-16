@@ -1,21 +1,21 @@
 # Skills
-- skill: Communication
-  items:
-    - 비개발자와도 기술적 요구사항을 쉽게 설명하고, 피드백을 수용하여 문제를 해결하는 능력을 갖추고 있습니다.
-    - 코드 리뷰 및 피드백 세션을 통해 팀의 코드 품질을 높이는 것을 지향합니다.
-
 - skill: Frontend
   items:
-    - React로 인터랙티브한 웹 애플리케이션을 개발해본 경험이 많습니다.
-    - Next.js의 Page Router와 App Router 환경에 모두 능숙합니다.
-    - CSR, SSR, SSG 방식을 활용해 프로젝트 요구 사항에 최적화된 렌더링 방식을 적용할 수 있습니다.
-    - React Native를 활용하여 모바일 앱을 출시하고 업데이트할 수 있습니다.
-    - 다양한 브라우저에서 트러블 슈팅을 통해 호환성 문제를 해결한 경험이 많습니다.
-    - Sass, Styled-components, Emotion, Tailwind 등으로 사용자 맞춤형 UI를 구현할 수 있습니다.
-    - 웹 접근성 및 SEO 최적화 작업 경험이 있습니다.
+    - React, Next.js(App Router · Pages Router), TypeScript
+    - React Query, Zustand, Redux Toolkit
+    - Tailwind CSS v4, SCSS, styled-components
 
-- skill: Backend
+- skill: Design System · Quality
   items:
-    - Node.js를 사용한 RESTful API 및 GraphQL API 설계와 서버 구축 경험이 있습니다.
-    - Prisma ORM을 사용해 데이터베이스 관리를 해본 경험이 있습니다.
-    - Next.js API Routes를 사용해 클라이언트와 서버 간 원활한 통신을 구현한 경험이 있습니다.
+    - Base UI, CVA, Storybook, Vite 라이브러리 빌드
+    - Vitest, Playwright, GitHub Actions
+
+- skill: AI Product
+  items:
+    - SSE 스트리밍 UI, LLM 응답 마크다운 렌더링
+    - Claude Code 기반 개발 워크플로(프로젝트 규약·커스텀 커맨드)
+
+- skill: Etc
+  items:
+    - React Native 앱 출시·운영
+    - Node.js, Prisma, PostgreSQL (개인 프로젝트 백엔드)
