@@ -24,7 +24,7 @@ resume_title: '프론트엔드 엔지니어'
 
 # used for the contact button in _layouts/resume.html
 resume_contact_email: 'bjkim6415@gmail.com'
-resume_header_intro: '<p>AI 에이전트 서비스의 <b>스트리밍 UI</b>와 사내 <b>디자인 시스템</b>을 맡고 있는 <b>5년차 프론트엔드 개발자</b>입니다.<br/>반복되는 문제는 구조로 추상화하고, 여러 팀이 함께 쓰는 코드는 변경 정책과 마이그레이션 가이드로 깨뜨리지 않고 바꿔 왔습니다.<br/>결정의 근거는 ADR과 문서로 남겨, 팀원과 AI 코딩 에이전트가 같은 기준으로 일하도록 만듭니다.</p>'
+resume_header_intro: '<p>AI 에이전트 서비스의 <b>스트리밍 UI</b>와 사내 <b>디자인 시스템</b>을 맡고 있는 <b>6년차 프론트엔드 개발자</b>입니다.<br/>반복되는 문제는 구조로 추상화하고, 여러 팀이 함께 쓰는 코드는 변경 정책과 마이그레이션 가이드로 깨뜨리지 않고 바꿔 왔습니다.<br/>결정의 근거는 ADR과 문서로 남겨, 팀원과 AI 코딩 에이전트가 같은 기준으로 일하도록 만듭니다.</p>'
 
 # use "yes" to display the email contact button,
 # "no" to display an "I'm not looking for work" message,
